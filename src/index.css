@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes dashFlow { to { stroke-dashoffset: -16; } }
+@keyframes dashFlowRev { to { stroke-dashoffset: 16; } }
+.flow { stroke-dasharray: 8 8; animation: dashFlow 0.7s linear infinite; }
+.flow-rev { stroke-dasharray: 8 8; animation: dashFlowRev 0.7s linear infinite; }
+
+body { background: #f8fafc; }
